@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ilocos Sur - Tourist Spots</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Welcome to Ilocos Sur</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Discover the Beauty of Ilocos Sur</h2>
+        <p>Explore amazing tourist spots and taste the local products.</p>
+    </section>
+
+    <!-- 3 Tourist Spots list -->
+<section>
+    <h2>Tourist Spots & Adventures</h2>
+    <div class="grid">
+        <div class="spot">
+            <img src="src/img/spot1.jpg" alt="Heritage houses in Vigan City">
+            <h3>Vigan City</h3>
+            <p>A UNESCO World Heritage Site famous for its cobblestone streets and Spanish colonial houses.</p>
+            <p>#Vigan #Heritage #Philippines #IlocosSur #Travel</p>
+        </div>
+
+        <div class="spot">
+            <img src="src/img/spot2.jpg" alt="Pagudpud Beach coastline">
+            <h3>Pagudpud Beach</h3>
+            <p>Relax on pristine white sand beaches, swim in clear waters, and enjoy the tropical vibe of Ilocos Sur’s northern coast.</p>
+            <p>#Pagudpud #Beach #IlocosSur #Travel #Philippines</p>
+        </div>
+
+        <div class="spot">
+            <img src="src/img/spot3.jpg" alt="Historic Bantay Bell Tower">
+            <h3>Bantay Bell Tower</h3>
+            <p>Climb the historic Bantay Bell Tower for panoramic views of the province and discover its rich cultural history.</p>
+            <p>#Bantay #History #Culture #IlocosTourism #TravelGoals</p>
+        </div>
+    </div>
+</section>
+
+    <!-- Section 2: Local Products -->
+<section>
+    <h2>Local Products</h2>
+    <table border="1" cellspacing="10" cellpadding="10" style="margin:auto; text-align:center;">
+        <tr>
+            <td>
+                <img src="src/img/product1.jpg" alt="Vigan Longganisa" width="150"><br>
+                <h4>Vigan Longganisa</h4>
+                <p>Garlic-flavored local sausages.</p>
+                <p><b>Price: ₱150</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product2.jpg" alt="Bagnet" width="150"><br>
+                <h4>Bagnet</h4>
+                <p>Crispy deep-fried pork belly.</p>
+                <p><b>Price: ₱350</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product3.jpg" alt="Empanada" width="150"><br>
+                <h4>Empanada</h4>
+                <p>Crunchy shell filled with egg, meat, and veggies.</p>
+                <p><b>Price: ₱50</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product4.jpg" alt="Sukang Iloko" width="150"><br>
+                <h4>Sukang Iloko</h4>
+                <p>Traditional Ilocano cane vinegar.</p>
+                <p><b>Price: ₱100</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="src/img/product5.jpg" alt="Chichacorn" width="150"><br>
+                <h4>Chichacorn</h4>
+                <p>Crispy flavored corn snack.</p>
+                <p><b>Price: ₱80</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product6.jpg" alt="Abel Iloko" width="150"><br>
+                <h4>Abel Iloko</h4>
+                <p>Beautifully woven traditional fabric.</p>
+                <p><b>Price: ₱500</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product7.jpg" alt="Burnay Jars" width="150"><br>
+                <h4>Burnay Jars</h4>
+                <p>Handcrafted traditional pottery jars.</p>
+                <p><b>Price: ₱1200</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product8.jpg" alt="Vigan Furniture" width="150"><br>
+                <h4>Vigan Furniture</h4>
+                <p>Elegant wooden crafts and furniture.</p>
+                <p><b>Price: ₱5000</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="src/img/product9.jpg" alt="Salted Egg" width="150"><br>
+                <h4>Salted Egg</h4>
+                <p>Preserved duck/pugo egg in pink shell.</p>
+                <p><b>Price: ₱15</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product10.jpg" alt="Inabel Bag" width="150"><br>
+                <h4>Inabel Bag</h4>
+                <p>Locally woven fashionable handbag.</p>
+                <p><b>Price: ₱800</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product11.jpg" alt="Cornick" width="150"><br>
+                <h4>Cornick</h4>
+                <p>Garlic-flavored crunchy fried corn.</p>
+                <p><b>Price: ₱50</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+            <td>
+                <img src="src/img/product12.jpg" alt="Tamarind Candy" width="150"><br>
+                <h4>Tamarind Candy</h4>
+                <p>Sweet and tangy local delicacy.</p>
+                <p><b>Price: ₱30</b></p>
+                <button style="background-color: lightgreen;" onclick="addToCart()">Add to Cart</button>
+                <button style="background-color: coral;" onclick="removeToCart()">Remove to Cart</button>
+            </td>
+        </tr>
+    </table>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Ilocos Sur Tourism</p>
+    </footer>
+</body>
+
+</html>
